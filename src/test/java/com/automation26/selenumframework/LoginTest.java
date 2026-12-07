@@ -110,7 +110,7 @@ import base.Baseclass;
 	    public void checkoutTest() {
 	    	logger.info("Checkout Test Started");
 	    	loginToApplication();
-
+	    	System.out.println(driver.getCurrentUrl());
 	        InventoryPage inventory = new InventoryPage(driver);
 
 	        inventory.addProduct();
