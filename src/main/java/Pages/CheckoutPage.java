@@ -78,6 +78,14 @@ public class CheckoutPage {
     }
 
     public void clickContinue() {
+
+        WebDriverWait wait =
+                new WebDriverWait(driver,
+                        Duration.ofSeconds(10));
+
+        wait.until(
+                ExpectedConditions.elementToBeClickable(continueBtn));
+
         driver.findElement(continueBtn).click();
     }
 
@@ -85,7 +93,7 @@ public class CheckoutPage {
 
         WebDriverWait wait =
                 new WebDriverWait(driver,
-                        Duration.ofSeconds(10));
+                        Duration.ofSeconds(20));
 
         wait.until(
                 ExpectedConditions.elementToBeClickable(finishBtn));
