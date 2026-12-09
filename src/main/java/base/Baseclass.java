@@ -23,6 +23,10 @@ public class Baseclass {
         ConfigReader config = new ConfigReader();
 
         String browser = config.getBrowser();
+        if(browser == null || browser.isEmpty())
+        {
+            browser = config.getBrowser();
+        }
 
         if(browser.equalsIgnoreCase("chrome")) {
 
