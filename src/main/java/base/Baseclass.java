@@ -22,7 +22,9 @@ public class Baseclass {
 
         ConfigReader config = new ConfigReader();
 
-        String browser = config.getBrowser();
+       // String browser = config.getBrowser();
+
+         String browser = System.getProperty("browser");
         if(browser == null || browser.isEmpty())
         {
             browser = config.getBrowser();
